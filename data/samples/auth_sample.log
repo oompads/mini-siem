@@ -1,0 +1,10 @@
+Dec 13 10:15:01 servidor sshd[1201]: Failed password for root from 203.0.113.50 port 52814 ssh2
+Dec 13 10:15:03 servidor sshd[1201]: Failed password for root from 203.0.113.50 port 52816 ssh2
+Dec 13 10:15:05 servidor sshd[1201]: Failed password for invalid user admin from 203.0.113.50 port 52818 ssh2
+Dec 13 10:15:07 servidor sshd[1201]: Failed password for invalid user test from 203.0.113.50 port 52820 ssh2
+Dec 13 10:15:09 servidor sshd[1201]: Failed password for root from 203.0.113.50 port 52822 ssh2
+Dec 13 10:16:12 servidor sshd[1210]: Failed password for maria from 198.51.100.7 port 40018 ssh2
+Dec 13 10:17:40 servidor sshd[1215]: Accepted password for maria from 198.51.100.7 port 40022 ssh2
+Dec 13 10:20:02 servidor CRON[1230]: pam_unix(cron:session): session opened for user root
+Dec 13 10:31:55 servidor sshd[1301]: Failed password for joao from 192.0.2.99 port 60110 ssh2
+Dec 13 10:32:20 servidor sshd[1305]: Accepted password for joao from 192.0.2.99 port 60114 ssh2
