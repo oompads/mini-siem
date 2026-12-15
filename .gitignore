@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Exceção: manter logs sintéticos de exemplo
+!data/samples/*.log
